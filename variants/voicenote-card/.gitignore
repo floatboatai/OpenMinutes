@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.workbench/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+exports/
+.aoe/
