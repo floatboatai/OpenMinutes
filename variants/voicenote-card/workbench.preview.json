@@ -1,0 +1,1142 @@
+{
+  "schemaVersion": 1,
+  "path": "/",
+  "readyTestId": "recorder-workbench-ready",
+  "responses": [
+    {
+      "method": "GET",
+      "path": "/api/bootstrap",
+      "body": {
+        "ok": true,
+        "data": {
+          "app": {
+            "name": "声记 · 录音卡工作台",
+            "version": "1.2.3",
+            "summary": "蓝牙配对录音卡，自动去重拉取音频并完成转写与总结。"
+          },
+          "device": {
+            "id": 1,
+            "serial": "MT20261201A019",
+            "bleAddress": "DEMO-BLE-ADDR-01",
+            "name": "MemoTalk S1",
+            "mac": "66:33:44:55:55:66",
+            "firmware": "1.0.9",
+            "pairingMode": "button_confirmed",
+            "batteryPct": 86,
+            "freeSpacePct": 74,
+            "storageFormat": "MP3",
+            "pairedAt": "2026-12-06T09:15:00.000Z",
+            "lastSeenAt": "2026-12-17T10:04:19.000Z",
+            "lastSyncAt": null
+          },
+          "env": {
+            "ready": true,
+            "pythonPath": "/opt/runtime/python",
+            "uvAvailable": true,
+            "bleakInstalled": true,
+            "memotalkInstalled": true,
+            "detail": "蓝牙驱动已就绪"
+          },
+          "syncState": {
+            "phase": "idle",
+            "reconnectId": null,
+            "transport": null,
+            "message": "",
+            "totalOnDevice": 0,
+            "totalNew": 0,
+            "downloadedCount": 0,
+            "skippedCount": 0,
+            "currentFile": null,
+            "bytesDone": 0,
+            "bytesTotal": 0,
+            "wifiSsid": null,
+            "updatedAt": null
+          },
+          "settings": {
+            "autoSync": true,
+            "autoPipeline": true,
+            "syncIntervalMin": 3,
+            "speakerDiarization": true,
+            "strictSecurity": true,
+            "wifiPreferred": true,
+            "greetingColumns": [
+              "timestamp",
+              "companyRole",
+              "greeting",
+              "note"
+            ]
+          },
+          "recordings": [
+            {
+              "id": 1,
+              "source": "synthetic",
+              "title": "明天的材料",
+              "deviceFilename": null,
+              "format": "mp3",
+              "sizeBytes": 246525,
+              "durationSec": 25,
+              "recordedAt": "2026-12-17T09:36:08.000Z",
+              "createdAt": "2026-12-17T09:37:31.000Z",
+              "updatedAt": "2026-12-17T09:37:37.000Z",
+              "status": "ready",
+              "progressPct": 100,
+              "errorMessage": null,
+              "summaryPreview": "小林也来。前面三页打八份，最后那张空白页不用打。",
+              "tags": [],
+              "isGreetingScene": false
+            },
+            {
+              "id": 2,
+              "source": "synthetic",
+              "title": "车停哪了",
+              "deviceFilename": null,
+              "format": "mp3",
+              "sizeBytes": 95085,
+              "durationSec": 9,
+              "recordedAt": "2026-12-17T05:08:43.000Z",
+              "createdAt": "2026-12-17T05:09:57.000Z",
+              "updatedAt": "2026-12-17T05:10:03.000Z",
+              "status": "ready",
+              "progressPct": 100,
+              "errorMessage": null,
+              "summaryPreview": "负二层，蓝色柱子 67 号，洗车店对面。",
+              "tags": [],
+              "isGreetingScene": false
+            },
+            {
+              "id": 3,
+              "source": "synthetic",
+              "title": "跟妈打电话",
+              "deviceFilename": null,
+              "format": "mp3",
+              "sizeBytes": 214365,
+              "durationSec": 21,
+              "recordedAt": "2026-12-16T12:51:32.000Z",
+              "createdAt": "2026-12-16T12:53:05.000Z",
+              "updatedAt": "2026-12-16T12:53:11.000Z",
+              "status": "ready",
+              "progressPct": 100,
+              "errorMessage": null,
+              "summaryPreview": "周六把蓝盖的玻璃饭盒带回去。冰箱里还剩两袋饺子，跟妈说先别包了。",
+              "tags": [],
+              "isGreetingScene": false
+            },
+            {
+              "id": 4,
+              "source": "synthetic",
+              "title": "窗边的尺寸",
+              "deviceFilename": null,
+              "format": "mp3",
+              "sizeBytes": 143565,
+              "durationSec": 14,
+              "recordedAt": "2026-12-16T01:54:49.000Z",
+              "createdAt": "2026-12-16T01:56:22.000Z",
+              "updatedAt": "2026-12-16T01:56:28.000Z",
+              "status": "ready",
+              "progressPct": 100,
+              "errorMessage": null,
+              "summaryPreview": "靠窗的墙长 1 米 82。插座离地记的是 34，没说单位。",
+              "tags": [],
+              "isGreetingScene": false
+            },
+            {
+              "id": 5,
+              "source": "synthetic",
+              "title": "带卷尺",
+              "deviceFilename": null,
+              "format": "mp3",
+              "sizeBytes": 25485,
+              "durationSec": 2,
+              "recordedAt": "2026-12-15T14:28:07.000Z",
+              "createdAt": "2026-12-15T14:29:35.000Z",
+              "updatedAt": "2026-12-15T14:29:41.000Z",
+              "status": "ready",
+              "progressPct": 100,
+              "errorMessage": null,
+              "summaryPreview": "明早出门带一下卷尺。",
+              "tags": [],
+              "isGreetingScene": false
+            },
+            {
+              "id": 6,
+              "source": "synthetic",
+              "title": "表格少了一行",
+              "deviceFilename": null,
+              "format": "mp3",
+              "sizeBytes": 229485,
+              "durationSec": 23,
+              "recordedAt": "2026-12-14T10:17:48.000Z",
+              "createdAt": "2026-12-14T10:19:44.000Z",
+              "updatedAt": "2026-12-14T10:19:50.000Z",
+              "status": "ready",
+              "progressPct": 100,
+              "errorMessage": null,
+              "summaryPreview": "可能还筛着“只看周六”。明早先查一下筛选，再决定要不要重新对表。",
+              "tags": [
+                "报名表"
+              ],
+              "isGreetingScene": false
+            },
+            {
+              "id": 7,
+              "source": "synthetic",
+              "title": "周一碰头",
+              "deviceFilename": null,
+              "format": "mp3",
+              "sizeBytes": 1472925,
+              "durationSec": 147,
+              "recordedAt": "2026-12-14T02:07:13.000Z",
+              "createdAt": "2026-12-14T02:11:20.000Z",
+              "updatedAt": "2026-12-14T02:11:26.000Z",
+              "status": "ready",
+              "progressPct": 100,
+              "errorMessage": null,
+              "summaryPreview": "报名表里几个手机号填了两次，先别删，可能是一家报了两个孩子。五箱书改到周六早上送，小周收到电话后再喊人来搬。",
+              "tags": [
+                "报名表",
+                "送书"
+              ],
+              "isGreetingScene": false
+            },
+            {
+              "id": 8,
+              "source": "synthetic",
+              "title": "球馆碰到老葛",
+              "deviceFilename": null,
+              "format": "mp3",
+              "sizeBytes": 296445,
+              "durationSec": 30,
+              "recordedAt": "2026-12-12T11:26:14.000Z",
+              "createdAt": "2026-12-12T11:28:31.000Z",
+              "updatedAt": "2026-12-12T11:28:37.000Z",
+              "status": "ready",
+              "progressPct": 100,
+              "errorMessage": null,
+              "summaryPreview": "介绍老葛和小唐认识。今天在四号场打，老葛多带了一支拍子。",
+              "tags": [],
+              "isGreetingScene": true
+            },
+            {
+              "id": 9,
+              "source": "synthetic",
+              "title": "改裤脚",
+              "deviceFilename": null,
+              "format": "mp3",
+              "sizeBytes": 278445,
+              "durationSec": 28,
+              "recordedAt": "2026-12-11T09:03:29.000Z",
+              "createdAt": "2026-12-11T09:05:51.000Z",
+              "updatedAt": "2026-12-11T09:05:57.000Z",
+              "status": "ready",
+              "progressPct": 100,
+              "errorMessage": null,
+              "summaryPreview": "裤脚留到鞋面，里面多留一点。明晚六点半前去拿。",
+              "tags": [],
+              "isGreetingScene": false
+            },
+            {
+              "id": 10,
+              "source": "synthetic",
+              "title": "试一下",
+              "deviceFilename": null,
+              "format": "mp3",
+              "sizeBytes": 72045,
+              "durationSec": 7,
+              "recordedAt": "2026-12-09T13:15:47.000Z",
+              "createdAt": "2026-12-09T13:17:55.000Z",
+              "updatedAt": "2026-12-09T13:18:01.000Z",
+              "status": "ready",
+              "progressPct": 100,
+              "errorMessage": null,
+              "summaryPreview": "试试放远一点能不能听清。",
+              "tags": [],
+              "isGreetingScene": false
+            }
+          ],
+          "hasActiveTasks": false
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/recordings",
+      "body": {
+        "ok": true,
+        "data": {
+          "recordings": [
+            {
+              "id": 1,
+              "source": "synthetic",
+              "title": "明天的材料",
+              "deviceFilename": null,
+              "format": "mp3",
+              "sizeBytes": 246525,
+              "durationSec": 25,
+              "recordedAt": "2026-12-17T09:36:08.000Z",
+              "createdAt": "2026-12-17T09:37:31.000Z",
+              "updatedAt": "2026-12-17T09:37:37.000Z",
+              "status": "ready",
+              "progressPct": 100,
+              "errorMessage": null,
+              "summaryPreview": "小林也来。前面三页打八份，最后那张空白页不用打。",
+              "tags": [],
+              "isGreetingScene": false
+            },
+            {
+              "id": 2,
+              "source": "synthetic",
+              "title": "车停哪了",
+              "deviceFilename": null,
+              "format": "mp3",
+              "sizeBytes": 95085,
+              "durationSec": 9,
+              "recordedAt": "2026-12-17T05:08:43.000Z",
+              "createdAt": "2026-12-17T05:09:57.000Z",
+              "updatedAt": "2026-12-17T05:10:03.000Z",
+              "status": "ready",
+              "progressPct": 100,
+              "errorMessage": null,
+              "summaryPreview": "负二层，蓝色柱子 67 号，洗车店对面。",
+              "tags": [],
+              "isGreetingScene": false
+            },
+            {
+              "id": 3,
+              "source": "synthetic",
+              "title": "跟妈打电话",
+              "deviceFilename": null,
+              "format": "mp3",
+              "sizeBytes": 214365,
+              "durationSec": 21,
+              "recordedAt": "2026-12-16T12:51:32.000Z",
+              "createdAt": "2026-12-16T12:53:05.000Z",
+              "updatedAt": "2026-12-16T12:53:11.000Z",
+              "status": "ready",
+              "progressPct": 100,
+              "errorMessage": null,
+              "summaryPreview": "周六把蓝盖的玻璃饭盒带回去。冰箱里还剩两袋饺子，跟妈说先别包了。",
+              "tags": [],
+              "isGreetingScene": false
+            },
+            {
+              "id": 4,
+              "source": "synthetic",
+              "title": "窗边的尺寸",
+              "deviceFilename": null,
+              "format": "mp3",
+              "sizeBytes": 143565,
+              "durationSec": 14,
+              "recordedAt": "2026-12-16T01:54:49.000Z",
+              "createdAt": "2026-12-16T01:56:22.000Z",
+              "updatedAt": "2026-12-16T01:56:28.000Z",
+              "status": "ready",
+              "progressPct": 100,
+              "errorMessage": null,
+              "summaryPreview": "靠窗的墙长 1 米 82。插座离地记的是 34，没说单位。",
+              "tags": [],
+              "isGreetingScene": false
+            },
+            {
+              "id": 5,
+              "source": "synthetic",
+              "title": "带卷尺",
+              "deviceFilename": null,
+              "format": "mp3",
+              "sizeBytes": 25485,
+              "durationSec": 2,
+              "recordedAt": "2026-12-15T14:28:07.000Z",
+              "createdAt": "2026-12-15T14:29:35.000Z",
+              "updatedAt": "2026-12-15T14:29:41.000Z",
+              "status": "ready",
+              "progressPct": 100,
+              "errorMessage": null,
+              "summaryPreview": "明早出门带一下卷尺。",
+              "tags": [],
+              "isGreetingScene": false
+            },
+            {
+              "id": 6,
+              "source": "synthetic",
+              "title": "表格少了一行",
+              "deviceFilename": null,
+              "format": "mp3",
+              "sizeBytes": 229485,
+              "durationSec": 23,
+              "recordedAt": "2026-12-14T10:17:48.000Z",
+              "createdAt": "2026-12-14T10:19:44.000Z",
+              "updatedAt": "2026-12-14T10:19:50.000Z",
+              "status": "ready",
+              "progressPct": 100,
+              "errorMessage": null,
+              "summaryPreview": "可能还筛着“只看周六”。明早先查一下筛选，再决定要不要重新对表。",
+              "tags": [
+                "报名表"
+              ],
+              "isGreetingScene": false
+            },
+            {
+              "id": 7,
+              "source": "synthetic",
+              "title": "周一碰头",
+              "deviceFilename": null,
+              "format": "mp3",
+              "sizeBytes": 1472925,
+              "durationSec": 147,
+              "recordedAt": "2026-12-14T02:07:13.000Z",
+              "createdAt": "2026-12-14T02:11:20.000Z",
+              "updatedAt": "2026-12-14T02:11:26.000Z",
+              "status": "ready",
+              "progressPct": 100,
+              "errorMessage": null,
+              "summaryPreview": "报名表里几个手机号填了两次，先别删，可能是一家报了两个孩子。五箱书改到周六早上送，小周收到电话后再喊人来搬。",
+              "tags": [
+                "报名表",
+                "送书"
+              ],
+              "isGreetingScene": false
+            },
+            {
+              "id": 8,
+              "source": "synthetic",
+              "title": "球馆碰到老葛",
+              "deviceFilename": null,
+              "format": "mp3",
+              "sizeBytes": 296445,
+              "durationSec": 30,
+              "recordedAt": "2026-12-12T11:26:14.000Z",
+              "createdAt": "2026-12-12T11:28:31.000Z",
+              "updatedAt": "2026-12-12T11:28:37.000Z",
+              "status": "ready",
+              "progressPct": 100,
+              "errorMessage": null,
+              "summaryPreview": "介绍老葛和小唐认识。今天在四号场打，老葛多带了一支拍子。",
+              "tags": [],
+              "isGreetingScene": true
+            },
+            {
+              "id": 9,
+              "source": "synthetic",
+              "title": "改裤脚",
+              "deviceFilename": null,
+              "format": "mp3",
+              "sizeBytes": 278445,
+              "durationSec": 28,
+              "recordedAt": "2026-12-11T09:03:29.000Z",
+              "createdAt": "2026-12-11T09:05:51.000Z",
+              "updatedAt": "2026-12-11T09:05:57.000Z",
+              "status": "ready",
+              "progressPct": 100,
+              "errorMessage": null,
+              "summaryPreview": "裤脚留到鞋面，里面多留一点。明晚六点半前去拿。",
+              "tags": [],
+              "isGreetingScene": false
+            },
+            {
+              "id": 10,
+              "source": "synthetic",
+              "title": "试一下",
+              "deviceFilename": null,
+              "format": "mp3",
+              "sizeBytes": 72045,
+              "durationSec": 7,
+              "recordedAt": "2026-12-09T13:15:47.000Z",
+              "createdAt": "2026-12-09T13:17:55.000Z",
+              "updatedAt": "2026-12-09T13:18:01.000Z",
+              "status": "ready",
+              "progressPct": 100,
+              "errorMessage": null,
+              "summaryPreview": "试试放远一点能不能听清。",
+              "tags": [],
+              "isGreetingScene": false
+            }
+          ],
+          "hasActiveTasks": false,
+          "syncState": {
+            "phase": "idle",
+            "reconnectId": null,
+            "transport": null,
+            "message": "",
+            "totalOnDevice": 0,
+            "totalNew": 0,
+            "downloadedCount": 0,
+            "skippedCount": 0,
+            "currentFile": null,
+            "bytesDone": 0,
+            "bytesTotal": 0,
+            "wifiSsid": null,
+            "updatedAt": null
+          },
+          "device": {
+            "id": 1,
+            "serial": "MT20261201A019",
+            "bleAddress": "DEMO-BLE-ADDR-01",
+            "name": "MemoTalk S1",
+            "mac": "66:33:44:55:55:66",
+            "firmware": "1.0.9",
+            "pairingMode": "button_confirmed",
+            "batteryPct": 86,
+            "freeSpacePct": 74,
+            "storageFormat": "MP3",
+            "pairedAt": "2026-12-06T09:15:00.000Z",
+            "lastSeenAt": "2026-12-17T10:04:19.000Z",
+            "lastSyncAt": null
+          }
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/recordings/1",
+      "body": {
+        "ok": true,
+        "data": {
+          "id": 1,
+          "source": "synthetic",
+          "title": "明天的材料",
+          "deviceFilename": null,
+          "deviceSerial": null,
+          "format": "mp3",
+          "sizeBytes": 246525,
+          "durationSec": 25,
+          "recordedAt": "2026-12-17T09:36:08.000Z",
+          "createdAt": "2026-12-17T09:37:31.000Z",
+          "updatedAt": "2026-12-17T09:37:37.000Z",
+          "status": "ready",
+          "progressPct": 100,
+          "errorMessage": null,
+          "summaryPreview": "小林也来。前面三页打八份，最后那张空白页不用打。",
+          "summaryText": "小林也来。前面三页打八份，最后那张空白页不用打。",
+          "keyPoints": [],
+          "actionItems": [
+            "小周打好后放到我桌上。"
+          ],
+          "tags": [],
+          "isGreetingScene": false,
+          "greetingEntries": [],
+          "transcriptSegments": [
+            {
+              "speaker": "说话人 1",
+              "text": "小周，明天那几份你打了吗？我刚看群里，小林说她也过来。",
+              "startMs": 136,
+              "endMs": 4856
+            },
+            {
+              "speaker": "说话人 2",
+              "text": "还没呢。你等会儿啊，我看一眼。",
+              "startMs": 4911,
+              "endMs": 8051
+            },
+            {
+              "speaker": "说话人 2",
+              "text": "嗯，加她一个是七个。",
+              "startMs": 8051,
+              "endMs": 11711
+            },
+            {
+              "speaker": "说话人 2",
+              "text": "哎，你发我那版，最后一页怎么是空的？",
+              "startMs": 11711,
+              "endMs": 15711
+            },
+            {
+              "speaker": "说话人 1",
+              "text": "啊？哦，那是我把后面那张表删了。",
+              "startMs": 15811,
+              "endMs": 18661
+            },
+            {
+              "speaker": "说话人 1",
+              "text": "你就打前面三页吧，打八份，留一份咱俩看。",
+              "startMs": 18661,
+              "endMs": 21651
+            },
+            {
+              "speaker": "说话人 2",
+              "text": "行。那我打完就放你桌上了啊。",
+              "startMs": 21686,
+              "endMs": 24366
+            }
+          ],
+          "transcriptText": "说话人 1：小周，明天那几份你打了吗？我刚看群里，小林说她也过来。\n说话人 2：还没呢。你等会儿啊，我看一眼。\n说话人 2：嗯，加她一个是七个。\n说话人 2：哎，你发我那版，最后一页怎么是空的？\n说话人 1：啊？哦，那是我把后面那张表删了。\n说话人 1：你就打前面三页吧，打八份，留一份咱俩看。\n说话人 2：行。那我打完就放你桌上了啊。"
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/recordings/2",
+      "body": {
+        "ok": true,
+        "data": {
+          "id": 2,
+          "source": "synthetic",
+          "title": "车停哪了",
+          "deviceFilename": null,
+          "deviceSerial": null,
+          "format": "mp3",
+          "sizeBytes": 95085,
+          "durationSec": 9,
+          "recordedAt": "2026-12-17T05:08:43.000Z",
+          "createdAt": "2026-12-17T05:09:57.000Z",
+          "updatedAt": "2026-12-17T05:10:03.000Z",
+          "status": "ready",
+          "progressPct": 100,
+          "errorMessage": null,
+          "summaryPreview": "负二层，蓝色柱子 67 号，洗车店对面。",
+          "summaryText": "负二层，蓝色柱子 67 号，洗车店对面。",
+          "keyPoints": [],
+          "actionItems": [],
+          "tags": [],
+          "isGreetingScene": false,
+          "greetingEntries": [],
+          "transcriptSegments": [
+            {
+              "speaker": null,
+              "text": "负二，呃，蓝色的，柱子上写的六十七。就那个，洗车店对面。",
+              "startMs": 193,
+              "endMs": 9153
+            }
+          ],
+          "transcriptText": "负二，呃，蓝色的，柱子上写的六十七。就那个，洗车店对面。"
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/recordings/3",
+      "body": {
+        "ok": true,
+        "data": {
+          "id": 3,
+          "source": "synthetic",
+          "title": "跟妈打电话",
+          "deviceFilename": null,
+          "deviceSerial": null,
+          "format": "mp3",
+          "sizeBytes": 214365,
+          "durationSec": 21,
+          "recordedAt": "2026-12-16T12:51:32.000Z",
+          "createdAt": "2026-12-16T12:53:05.000Z",
+          "updatedAt": "2026-12-16T12:53:11.000Z",
+          "status": "ready",
+          "progressPct": 100,
+          "errorMessage": null,
+          "summaryPreview": "周六把蓝盖的玻璃饭盒带回去。冰箱里还剩两袋饺子，跟妈说先别包了。",
+          "summaryText": "周六把蓝盖的玻璃饭盒带回去。冰箱里还剩两袋饺子，跟妈说先别包了。",
+          "keyPoints": [],
+          "actionItems": [],
+          "tags": [],
+          "isGreetingScene": false,
+          "greetingEntries": [],
+          "transcriptSegments": [
+            {
+              "speaker": null,
+              "text": "喂，妈。嗯，我到楼下了。你上回那个玻璃饭盒，是不是在我这儿啊？",
+              "startMs": 234,
+              "endMs": 6684
+            },
+            {
+              "speaker": null,
+              "text": "哦对，蓝盖子那个。那我周六给你带回去。",
+              "startMs": 6684,
+              "endMs": 10354
+            },
+            {
+              "speaker": null,
+              "text": "别别别，你别再包了，我冰箱里还有两袋饺子呢。真的，上回你给我拿的还没吃完呢。",
+              "startMs": 10354,
+              "endMs": 16984
+            },
+            {
+              "speaker": null,
+              "text": "嗯，好。哎我进电梯了，先挂了啊。",
+              "startMs": 16984,
+              "endMs": 21114
+            }
+          ],
+          "transcriptText": "喂，妈。嗯，我到楼下了。你上回那个玻璃饭盒，是不是在我这儿啊？\n哦对，蓝盖子那个。那我周六给你带回去。\n别别别，你别再包了，我冰箱里还有两袋饺子呢。真的，上回你给我拿的还没吃完呢。\n嗯，好。哎我进电梯了，先挂了啊。"
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/recordings/4",
+      "body": {
+        "ok": true,
+        "data": {
+          "id": 4,
+          "source": "synthetic",
+          "title": "窗边的尺寸",
+          "deviceFilename": null,
+          "deviceSerial": null,
+          "format": "mp3",
+          "sizeBytes": 143565,
+          "durationSec": 14,
+          "recordedAt": "2026-12-16T01:54:49.000Z",
+          "createdAt": "2026-12-16T01:56:22.000Z",
+          "updatedAt": "2026-12-16T01:56:28.000Z",
+          "status": "ready",
+          "progressPct": 100,
+          "errorMessage": null,
+          "summaryPreview": "靠窗的墙长 1 米 82。插座离地记的是 34，没说单位。",
+          "summaryText": "靠窗的墙长 1 米 82。插座离地记的是 34，没说单位。",
+          "keyPoints": [],
+          "actionItems": [],
+          "tags": [],
+          "isGreetingScene": false,
+          "greetingEntries": [],
+          "transcriptSegments": [
+            {
+              "speaker": null,
+              "text": "靠窗这面墙，嗯，一米八二。",
+              "startMs": 84,
+              "endMs": 3574
+            },
+            {
+              "speaker": null,
+              "text": "那个插座，离地……等会儿啊，我从底下量。",
+              "startMs": 3574,
+              "endMs": 10064
+            },
+            {
+              "speaker": null,
+              "text": "三十四。对，三十四。",
+              "startMs": 10064,
+              "endMs": 14044
+            }
+          ],
+          "transcriptText": "靠窗这面墙，嗯，一米八二。\n那个插座，离地……等会儿啊，我从底下量。\n三十四。对，三十四。"
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/recordings/5",
+      "body": {
+        "ok": true,
+        "data": {
+          "id": 5,
+          "source": "synthetic",
+          "title": "带卷尺",
+          "deviceFilename": null,
+          "deviceSerial": null,
+          "format": "mp3",
+          "sizeBytes": 25485,
+          "durationSec": 2,
+          "recordedAt": "2026-12-15T14:28:07.000Z",
+          "createdAt": "2026-12-15T14:29:35.000Z",
+          "updatedAt": "2026-12-15T14:29:41.000Z",
+          "status": "ready",
+          "progressPct": 100,
+          "errorMessage": null,
+          "summaryPreview": "明早出门带一下卷尺。",
+          "summaryText": "明早出门带一下卷尺。",
+          "keyPoints": [],
+          "actionItems": [],
+          "tags": [],
+          "isGreetingScene": false,
+          "greetingEntries": [],
+          "transcriptSegments": [
+            {
+              "speaker": null,
+              "text": "明早出门带一下卷尺。",
+              "startMs": 168,
+              "endMs": 2088
+            }
+          ],
+          "transcriptText": "明早出门带一下卷尺。"
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/recordings/6",
+      "body": {
+        "ok": true,
+        "data": {
+          "id": 6,
+          "source": "synthetic",
+          "title": "表格少了一行",
+          "deviceFilename": null,
+          "deviceSerial": null,
+          "format": "mp3",
+          "sizeBytes": 229485,
+          "durationSec": 23,
+          "recordedAt": "2026-12-14T10:17:48.000Z",
+          "createdAt": "2026-12-14T10:19:44.000Z",
+          "updatedAt": "2026-12-14T10:19:50.000Z",
+          "status": "ready",
+          "progressPct": 100,
+          "errorMessage": null,
+          "summaryPreview": "可能还筛着“只看周六”。明早先查一下筛选，再决定要不要重新对表。",
+          "summaryText": "可能还筛着“只看周六”。明早先查一下筛选，再决定要不要重新对表。",
+          "keyPoints": [],
+          "actionItems": [],
+          "tags": [
+            "报名表"
+          ],
+          "isGreetingScene": false,
+          "greetingEntries": [],
+          "transcriptSegments": [
+            {
+              "speaker": null,
+              "text": "刚才那个表格啊，我想起来了。上次不是也少了一行吗？好像是小周把那一行给隐藏了。",
+              "startMs": 92,
+              "endMs": 9262
+            },
+            {
+              "speaker": null,
+              "text": "嗯，不对，应该是我自己筛过一遍，选的只看周六的，后来就忘了把它点回来了。",
+              "startMs": 9262,
+              "endMs": 16182
+            },
+            {
+              "speaker": null,
+              "text": "明天到公司先看一下那个小漏斗，别又从头对一遍了。",
+              "startMs": 16182,
+              "endMs": 22692
+            }
+          ],
+          "transcriptText": "刚才那个表格啊，我想起来了。上次不是也少了一行吗？好像是小周把那一行给隐藏了。\n嗯，不对，应该是我自己筛过一遍，选的只看周六的，后来就忘了把它点回来了。\n明天到公司先看一下那个小漏斗，别又从头对一遍了。"
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/recordings/7",
+      "body": {
+        "ok": true,
+        "data": {
+          "id": 7,
+          "source": "synthetic",
+          "title": "周一碰头",
+          "deviceFilename": null,
+          "deviceSerial": null,
+          "format": "mp3",
+          "sizeBytes": 1472925,
+          "durationSec": 147,
+          "recordedAt": "2026-12-14T02:07:13.000Z",
+          "createdAt": "2026-12-14T02:11:20.000Z",
+          "updatedAt": "2026-12-14T02:11:26.000Z",
+          "status": "ready",
+          "progressPct": 100,
+          "errorMessage": null,
+          "summaryPreview": "报名表里几个手机号填了两次，先别删，可能是一家报了两个孩子。五箱书改到周六早上送，小周收到电话后再喊人来搬。",
+          "summaryText": "报名表里几个手机号填了两次，先别删，可能是一家报了两个孩子。五箱书改到周六早上送，小周收到电话后再喊人来搬。",
+          "keyPoints": [
+            "教室里两排桌子，家长也坐进去可能太挤。",
+            "书预计周六早上八点到九点送到，小推车坏了。"
+          ],
+          "actionItems": [
+            "把重复的号码标出来，问清楚再印名牌。",
+            "下班去看看走廊的长椅能不能坐。"
+          ],
+          "tags": [
+            "报名表",
+            "送书"
+          ],
+          "isGreetingScene": false,
+          "greetingEntries": [],
+          "transcriptSegments": [
+            {
+              "speaker": "说话人 1",
+              "text": "我这儿其实没什么，上周就一直在弄那个报名的事儿。开始不是说周三就关了吗？后来周五不是又开了一天嘛。然后我就发现有几个人报了两次。",
+              "startMs": 82,
+              "endMs": 11832
+            },
+            {
+              "speaker": "说话人 1",
+              "text": "就这个，哎，等我一下啊，我把它拖过来。你看，这两个手机号是一样的，上头那个他填的是自己名字，下面那个写的小朋友的名字。这个我没敢删啊。",
+              "startMs": 11832,
+              "endMs": 22512
+            },
+            {
+              "speaker": "说话人 1",
+              "text": "还有一个，一个家长在群里问，说家里俩孩子能不能都带着。我说你先等一下，我还得问问那边有多少位置。",
+              "startMs": 22512,
+              "endMs": 30882
+            },
+            {
+              "speaker": "说话人 1",
+              "text": "我记得上次咱去看那个屋子，中间是摆了两排桌子吧？",
+              "startMs": 30882,
+              "endMs": 36762
+            },
+            {
+              "speaker": "说话人 2",
+              "text": "两排，对。门口其实还有一张小的，但那个好像是放东西的吧。哎你等一下，我那天拍了照片。",
+              "startMs": 36867,
+              "endMs": 46137
+            },
+            {
+              "speaker": "说话人 2",
+              "text": "嗯……看到了，靠窗这边是四张，靠墙这边也是四张。你看，就这儿，我觉得要是大人也坐里面的话，过都过不去。",
+              "startMs": 46137,
+              "endMs": 57707
+            },
+            {
+              "speaker": "说话人 3",
+              "text": "那要不我今天下班拐过去一趟？反正我骑车就从他门口过。我顺便问问，走廊那一溜长椅能不能坐人。能坐的话就好说了，大人可以在外面等会儿。",
+              "startMs": 57934,
+              "endMs": 70364
+            },
+            {
+              "speaker": "说话人 3",
+              "text": "你先把重的那几个标一下，回头我挨个问问，是不是给两个孩子报的。人数还没准儿，你那个名牌先别急着印。",
+              "startMs": 70364,
+              "endMs": 78014
+            },
+            {
+              "speaker": "说话人 1",
+              "text": "成。那你去之前跟他们说一声啊，他们周一好像关得早。",
+              "startMs": 78139,
+              "endMs": 83149
+            },
+            {
+              "speaker": "说话人 1",
+              "text": "哎，今天周一吧？对。那行，我先把表发给你。下面还有谁？小周你那边呢？",
+              "startMs": 83149,
+              "endMs": 90539
+            },
+            {
+              "speaker": "说话人 2",
+              "text": "我啊？我是有个事想问一下，你们有谁周六早上能早点儿来吗？",
+              "startMs": 90901,
+              "endMs": 96841
+            },
+            {
+              "speaker": "说话人 2",
+              "text": "我本来跟那个送书的师傅约的是周五下午。昨天他给我打电话，说是他们这两天库房在搬，车子进不去，得周六一早才能送。",
+              "startMs": 96841,
+              "endMs": 106811
+            },
+            {
+              "speaker": "说话人 2",
+              "text": "然后我就想我早点儿来呗。后来一看那个单子，我以为就一箱嘛，结果是，呃，五箱。那个楼梯我一个人实在搬不动。",
+              "startMs": 106811,
+              "endMs": 116681
+            },
+            {
+              "speaker": "说话人 2",
+              "text": "你说我要是把车停在后门儿那边，他能不能直接给我从后门口推过来？上回好像是有个小推车的吧，就是平时装水那个，轮子有点儿不太灵的那个。",
+              "startMs": 116681,
+              "endMs": 127341
+            },
+            {
+              "speaker": "说话人 3",
+              "text": "那个车上次就坏了，我给它推到楼底下去，差点儿没给我手给夹了。",
+              "startMs": 127507,
+              "endMs": 133027
+            },
+            {
+              "speaker": "说话人 3",
+              "text": "没事儿，我周六可以早点儿来。我跟你俩人一人搬两趟就差不多了。师傅说几点了吗？",
+              "startMs": 133027,
+              "endMs": 138747
+            },
+            {
+              "speaker": "说话人 2",
+              "text": "说是八点到九点之间，他出发之前会打我电话的。",
+              "startMs": 138890,
+              "endMs": 143010
+            },
+            {
+              "speaker": "说话人 2",
+              "text": "你不用那么早，我到时候给你发个消息。哎，那行，谢谢啊。",
+              "startMs": 143010,
+              "endMs": 146970
+            }
+          ],
+          "transcriptText": "说话人 1：我这儿其实没什么，上周就一直在弄那个报名的事儿。开始不是说周三就关了吗？后来周五不是又开了一天嘛。然后我就发现有几个人报了两次。\n说话人 1：就这个，哎，等我一下啊，我把它拖过来。你看，这两个手机号是一样的，上头那个他填的是自己名字，下面那个写的小朋友的名字。这个我没敢删啊。\n说话人 1：还有一个，一个家长在群里问，说家里俩孩子能不能都带着。我说你先等一下，我还得问问那边有多少位置。\n说话人 1：我记得上次咱去看那个屋子，中间是摆了两排桌子吧？\n说话人 2：两排，对。门口其实还有一张小的，但那个好像是放东西的吧。哎你等一下，我那天拍了照片。\n说话人 2：嗯……看到了，靠窗这边是四张，靠墙这边也是四张。你看，就这儿，我觉得要是大人也坐里面的话，过都过不去。\n说话人 3：那要不我今天下班拐过去一趟？反正我骑车就从他门口过。我顺便问问，走廊那一溜长椅能不能坐人。能坐的话就好说了，大人可以在外面等会儿。\n说话人 3：你先把重的那几个标一下，回头我挨个问问，是不是给两个孩子报的。人数还没准儿，你那个名牌先别急着印。\n说话人 1：成。那你去之前跟他们说一声啊，他们周一好像关得早。\n说话人 1：哎，今天周一吧？对。那行，我先把表发给你。下面还有谁？小周你那边呢？\n说话人 2：我啊？我是有个事想问一下，你们有谁周六早上能早点儿来吗？\n说话人 2：我本来跟那个送书的师傅约的是周五下午。昨天他给我打电话，说是他们这两天库房在搬，车子进不去，得周六一早才能送。\n说话人 2：然后我就想我早点儿来呗。后来一看那个单子，我以为就一箱嘛，结果是，呃，五箱。那个楼梯我一个人实在搬不动。\n说话人 2：你说我要是把车停在后门儿那边，他能不能直接给我从后门口推过来？上回好像是有个小推车的吧，就是平时装水那个，轮子有点儿不太灵的那个。\n说话人 3：那个车上次就坏了，我给它推到楼底下去，差点儿没给我手给夹了。\n说话人 3：没事儿，我周六可以早点儿来。我跟你俩人一人搬两趟就差不多了。师傅说几点了吗？\n说话人 2：说是八点到九点之间，他出发之前会打我电话的。\n说话人 2：你不用那么早，我到时候给你发个消息。哎，那行，谢谢啊。"
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/recordings/8",
+      "body": {
+        "ok": true,
+        "data": {
+          "id": 8,
+          "source": "synthetic",
+          "title": "球馆碰到老葛",
+          "deviceFilename": null,
+          "deviceSerial": null,
+          "format": "mp3",
+          "sizeBytes": 296445,
+          "durationSec": 30,
+          "recordedAt": "2026-12-12T11:26:14.000Z",
+          "createdAt": "2026-12-12T11:28:31.000Z",
+          "updatedAt": "2026-12-12T11:28:37.000Z",
+          "status": "ready",
+          "progressPct": 100,
+          "errorMessage": null,
+          "summaryPreview": "介绍老葛和小唐认识。今天在四号场打，老葛多带了一支拍子。",
+          "summaryText": "介绍老葛和小唐认识。今天在四号场打，老葛多带了一支拍子。",
+          "keyPoints": [],
+          "actionItems": [],
+          "tags": [],
+          "isGreetingScene": true,
+          "greetingEntries": [
+            {
+              "person": "老葛",
+              "companyRole": "球友",
+              "timestampMs": 203,
+              "timestamp": "00:00",
+              "greeting": "在门口招呼老葛，介绍小唐。",
+              "note": "多带了一支拍子。"
+            },
+            {
+              "person": "小唐",
+              "companyRole": "球友",
+              "timestampMs": 5803,
+              "timestamp": "00:05",
+              "greeting": "介绍群里常发场地的老葛。",
+              "note": "上次穿黄衣服的球友。"
+            }
+          ],
+          "transcriptSegments": [
+            {
+              "speaker": "说话人 1",
+              "text": "哎，老葛！这儿。这是我跟你说的那个小唐，平时也来这儿打。",
+              "startMs": 203,
+              "endMs": 5803
+            },
+            {
+              "speaker": "说话人 1",
+              "text": "小唐，这是老葛，咱们群里那个，天天发场地的。",
+              "startMs": 5803,
+              "endMs": 9683
+            },
+            {
+              "speaker": "说话人 2",
+              "text": "你好你好。哎，我见过你，你上回是不是穿个黄衣服，在最里边那块儿？",
+              "startMs": 9683,
+              "endMs": 15403
+            },
+            {
+              "speaker": "说话人 3",
+              "text": "对，穿黄衣服那个就是我。哎，今天我就带了一支拍子，我还以为这儿有得借呢。",
+              "startMs": 15465,
+              "endMs": 23265
+            },
+            {
+              "speaker": "说话人 2",
+              "text": "没事儿，我多带了一支，在包里呢。走吧，今天四号场，咱先热热身。",
+              "startMs": 23289,
+              "endMs": 29289
+            }
+          ],
+          "transcriptText": "说话人 1：哎，老葛！这儿。这是我跟你说的那个小唐，平时也来这儿打。\n说话人 1：小唐，这是老葛，咱们群里那个，天天发场地的。\n说话人 2：你好你好。哎，我见过你，你上回是不是穿个黄衣服，在最里边那块儿？\n说话人 3：对，穿黄衣服那个就是我。哎，今天我就带了一支拍子，我还以为这儿有得借呢。\n说话人 2：没事儿，我多带了一支，在包里呢。走吧，今天四号场，咱先热热身。"
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/recordings/9",
+      "body": {
+        "ok": true,
+        "data": {
+          "id": 9,
+          "source": "synthetic",
+          "title": "改裤脚",
+          "deviceFilename": null,
+          "deviceSerial": null,
+          "format": "mp3",
+          "sizeBytes": 278445,
+          "durationSec": 28,
+          "recordedAt": "2026-12-11T09:03:29.000Z",
+          "createdAt": "2026-12-11T09:05:51.000Z",
+          "updatedAt": "2026-12-11T09:05:57.000Z",
+          "status": "ready",
+          "progressPct": 100,
+          "errorMessage": null,
+          "summaryPreview": "裤脚留到鞋面，里面多留一点。明晚六点半前去拿。",
+          "summaryText": "裤脚留到鞋面，里面多留一点。明晚六点半前去拿。",
+          "keyPoints": [],
+          "actionItems": [],
+          "tags": [],
+          "isGreetingScene": false,
+          "greetingEntries": [],
+          "transcriptSegments": [
+            {
+              "speaker": "说话人 1",
+              "text": "你这个裤脚要是按你刚才折的那个，蹲下来就短啦。",
+              "startMs": 175,
+              "endMs": 5835
+            },
+            {
+              "speaker": "说话人 1",
+              "text": "来，你站直，别低头。你看，留到鞋面这儿就差不多了。",
+              "startMs": 5835,
+              "endMs": 11275
+            },
+            {
+              "speaker": "说话人 1",
+              "text": "里面我给你多留一点，万一回去觉得短了还能放出来。",
+              "startMs": 11275,
+              "endMs": 16175
+            },
+            {
+              "speaker": "说话人 2",
+              "text": "好，就按您说的来。那我什么时候来拿呀？明天晚上您在吗？",
+              "startMs": 16279,
+              "endMs": 21959
+            },
+            {
+              "speaker": "说话人 1",
+              "text": "在的，在的。你六点半之前来啊，我七点得去接我外孙。",
+              "startMs": 21959,
+              "endMs": 27559
+            }
+          ],
+          "transcriptText": "说话人 1：你这个裤脚要是按你刚才折的那个，蹲下来就短啦。\n说话人 1：来，你站直，别低头。你看，留到鞋面这儿就差不多了。\n说话人 1：里面我给你多留一点，万一回去觉得短了还能放出来。\n说话人 2：好，就按您说的来。那我什么时候来拿呀？明天晚上您在吗？\n说话人 1：在的，在的。你六点半之前来啊，我七点得去接我外孙。"
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/recordings/10",
+      "body": {
+        "ok": true,
+        "data": {
+          "id": 10,
+          "source": "synthetic",
+          "title": "试一下",
+          "deviceFilename": null,
+          "deviceSerial": null,
+          "format": "mp3",
+          "sizeBytes": 72045,
+          "durationSec": 7,
+          "recordedAt": "2026-12-09T13:15:47.000Z",
+          "createdAt": "2026-12-09T13:17:55.000Z",
+          "updatedAt": "2026-12-09T13:18:01.000Z",
+          "status": "ready",
+          "progressPct": 100,
+          "errorMessage": null,
+          "summaryPreview": "试试放远一点能不能听清。",
+          "summaryText": "试试放远一点能不能听清。",
+          "keyPoints": [],
+          "actionItems": [],
+          "tags": [],
+          "isGreetingScene": false,
+          "greetingEntries": [],
+          "transcriptSegments": [
+            {
+              "speaker": null,
+              "text": "喂，喂。放这儿能听清吗？",
+              "startMs": 54,
+              "endMs": 5234
+            },
+            {
+              "speaker": null,
+              "text": "现在呢？",
+              "startMs": 5234,
+              "endMs": 6934
+            }
+          ],
+          "transcriptText": "喂，喂。放这儿能听清吗？\n现在呢？"
+        }
+      }
+    }
+  ]
+}
